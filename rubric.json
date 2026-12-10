@@ -1,0 +1,37 @@
+{
+  "subject": "Class 12 Science",
+  "questions": {
+    "1": {
+      "text": "State Lenz's law. Show that it is consistent with the law of conservation of energy.",
+      "points": [
+        {"id": "1a", "marks": 1, "desc": "Statement: the direction of the induced emf/current is such that it opposes the change (in magnetic flux) that produces it"},
+        {"id": "1b", "marks": 1, "desc": "Explains that work must be done against the opposing force/effect (e.g. pushing a magnet towards a coil) to induce the current"},
+        {"id": "1c", "marks": 1, "desc": "Concludes this mechanical work is converted into electrical energy, so energy is conserved (if the effect aided the change, energy would be created from nothing)"}
+      ]
+    },
+    "2": {
+      "text": "Why do transition metal compounds show colour? Give one example.",
+      "points": [
+        {"id": "2a", "marks": 1, "desc": "Partially filled d-orbitals: d-d transition, an electron is excited from a lower d-level to a higher d-level by absorbing visible light"},
+        {"id": "2b", "marks": 1, "desc": "The compound shows the complementary colour of the light absorbed, and/or gives a correct example (e.g. Cu2+ blue, MnO4- purple, Ti3+ purple)"}
+      ]
+    },
+    "3": {
+      "text": "Explain DNA replication. Draw a labelled diagram of the replication fork.",
+      "points": [
+        {"id": "3a", "marks": 1, "desc": "Semi-conservative: each new DNA molecule has one parental strand and one newly synthesised strand"},
+        {"id": "3b", "marks": 1, "desc": "Helicase unwinds/opens the double helix at the origin of replication, forming the replication fork"},
+        {"id": "3c", "marks": 1, "desc": "DNA polymerase adds nucleotides only in the 5' to 3' direction: continuous synthesis on the leading strand"},
+        {"id": "3d", "marks": 1, "desc": "Lagging strand is made discontinuously as Okazaki fragments, later joined by DNA ligase"}
+      ]
+    },
+    "4": {
+      "text": "Define threshold frequency. Write Einstein's photoelectric equation and explain the terms.",
+      "points": [
+        {"id": "4a", "marks": 1, "desc": "Threshold frequency: the minimum frequency of incident light below which no photoelectrons are emitted from a metal surface"},
+        {"id": "4b", "marks": 1, "desc": "Correct equation: hv = phi0 + KEmax (or KEmax = hv - phi0 / (1/2)mv^2 = hv - phi0)"},
+        {"id": "4c", "marks": 1, "desc": "Explains terms: hv is photon energy, phi0 is the work function of the metal, KEmax is the maximum kinetic energy of emitted electrons"}
+      ]
+    }
+  }
+}

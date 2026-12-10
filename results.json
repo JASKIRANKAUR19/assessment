@@ -1,0 +1,405 @@
+{
+  "results": {
+    "1": {
+      "transcript": "Q1 Lenz's Law says that the induced current\nflows in such a direction that it\nopposes the change in flux that\nproduced it . If we push a magnet\ntowards a coil , the coil behaves like a\nmagnet and repels it , so we have to\ndo work against this force . This work\nis converted into electrical energy in\nthe coil , so energy is conserved . If the\ninduced current helped the change ,\nenergy would be created from nothing .",
+      "score": 3.0,
+      "max": 3,
+      "points": [
+        {
+          "id": "1a",
+          "status": "present",
+          "evidence": "the induced current flows in such a direction that it opposes the change in flux that produced it"
+        },
+        {
+          "id": "1b",
+          "status": "present",
+          "evidence": "If we push a magnet towards a coil , the coil behaves like a magnet and repels it , so we have to do work against this force"
+        },
+        {
+          "id": "1c",
+          "status": "present",
+          "evidence": "This work is converted into electrical energy in the coil , so energy is conserved . If the induced current helped the change , energy would be created from nothing"
+        }
+      ],
+      "runs": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "confidence": "high",
+      "reason": "clean read, consistent scoring across runs",
+      "extras": {
+        "crossed_out": [],
+        "margin": [],
+        "diagrams": [],
+        "pages": [
+          1
+        ]
+      }
+    },
+    "2": {
+      "transcript": "Q2 Transition metals have partially filled\nd-orbitals . Electrons absorb some light\nand jump b/w d-levels , so the compound\nlook coloured",
+      "score": 1.0,
+      "max": 2,
+      "points": [
+        {
+          "id": "2a",
+          "status": "present",
+          "evidence": "Transition metals have partially filled d-orbitals . Electrons absorb some light and jump b/w d-levels"
+        },
+        {
+          "id": "2b",
+          "status": "absent",
+          "evidence": ""
+        }
+      ],
+      "runs": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "confidence": "high",
+      "reason": "clean read, consistent scoring across runs",
+      "extras": {
+        "crossed_out": [],
+        "margin": [
+          "d-d transition revise"
+        ],
+        "diagrams": [],
+        "pages": [
+          1
+        ]
+      }
+    },
+    "3": {
+      "transcript": "DNA replication is semi conservative\nbecause each new DNA molecules has\none old strand and one new strand\nThe enzyme helicase opens the double\nhelix at the origin of replication\nand forms the replication fork\nDNA polymerase adds nucleotides only\nin the 5' to 3' directions, so the\nleading strand is made continuously\n[DIAGRAM: Diagram of DNA replication fork; labels: fork moves, Parental DNA, helicase, leading strand, Okazaki fragment, Lagging strand]\nThe lagging strand is made in small\npieces called Okazaki fragments, which\nare joined by DNA ligase",
+      "score": 4.0,
+      "max": 4,
+      "points": [
+        {
+          "id": "3a",
+          "status": "present",
+          "evidence": "DNA replication is semi conservative\nbecause each new DNA molecules has\none old strand and one new strand"
+        },
+        {
+          "id": "3b",
+          "status": "present",
+          "evidence": "The enzyme helicase opens the double\nhelix at the origin of replication\nand forms the replication fork"
+        },
+        {
+          "id": "3c",
+          "status": "present",
+          "evidence": "DNA polymerase adds nucleotides only\nin the 5' to 3' directions, so the\nleading strand is made continuously"
+        },
+        {
+          "id": "3d",
+          "status": "present",
+          "evidence": "The lagging strand is made in small\npieces called Okazaki fragments, which\nare joined by DNA ligase"
+        }
+      ],
+      "runs": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "confidence": "medium",
+      "reason": "answer continues across a page break with no header (attached by carry-over)",
+      "extras": {
+        "crossed_out": [],
+        "margin": [],
+        "diagrams": [
+          "Diagram of DNA replication fork; labels: fork moves, Parental DNA, helicase, leading strand, Okazaki fragment, Lagging strand"
+        ],
+        "pages": [
+          1,
+          2
+        ]
+      }
+    },
+    "4": {
+      "transcript": "Threshold frequency is the minimum\nfrequency of light needed to emit\nelectrons from a metal surface.\nEinstein's equations is h\nu = KE + W\nh\nu = \u03c6_0 + KE max . Here h\nu is the\nphoton energy , \u03c6_0 is the work\nfunction and KE max is the\nmaximum kinetic energy of the\nelectrons.",
+      "score": 3.0,
+      "max": 3,
+      "points": [
+        {
+          "id": "4a",
+          "status": "present",
+          "evidence": "Threshold frequency is the minimum frequency of light needed to emit electrons from a metal surface."
+        },
+        {
+          "id": "4b",
+          "status": "present",
+          "evidence": "h u = \u03c6_0 + KE max"
+        },
+        {
+          "id": "4c",
+          "status": "present",
+          "evidence": "Here h u is the photon energy , \u03c6_0 is the work function and KE max is the maximum kinetic energy of the electrons."
+        }
+      ],
+      "runs": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "confidence": "high",
+      "reason": "clean read, consistent scoring across runs",
+      "extras": {
+        "crossed_out": [],
+        "margin": [],
+        "diagrams": [],
+        "pages": [
+          2
+        ]
+      }
+    }
+  },
+  "unassigned_lines": [
+    {
+      "text": "Class 12 Science..",
+      "type": "text",
+      "legibility": "clear",
+      "q_header": null
+    }
+  ],
+  "raw_pages": [
+    [
+      {
+        "text": "Class 12 Science..",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "Q1 Lenz's Law says that the induced current",
+        "type": "header",
+        "legibility": "clear",
+        "q_header": "1"
+      },
+      {
+        "text": "flows in such a direction that it",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "opposes the change in flux that",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "produced it . If we push a magnet",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "towards a coil , the coil behaves like a",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "magnet and repels it , so we have to",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "do work against this force . This work",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "is converted into electrical energy in",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "the coil , so energy is conserved . If the",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "induced current helped the change ,",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "energy would be created from nothing .",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "Q2 Transition metals have partially filled",
+        "type": "header",
+        "legibility": "clear",
+        "q_header": "2"
+      },
+      {
+        "text": "d-orbitals . Electrons absorb some light",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "and jump b/w d-levels , so the compound",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "look coloured",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "d-d transition revise",
+        "type": "margin",
+        "legibility": "fair",
+        "q_header": null
+      },
+      {
+        "text": "DNA replication is semi conservative",
+        "type": "header",
+        "legibility": "clear",
+        "q_header": "3"
+      },
+      {
+        "text": "because each new DNA molecules has",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "one old strand and one new strand",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "The enzyme helicase opens the double",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "helix at the origin of replication",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "and forms the replication fork",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      }
+    ],
+    [
+      {
+        "text": "DNA polymerase adds nucleotides only",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "in the 5' to 3' directions, so the",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "leading strand is made continuously",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "Diagram of DNA replication fork; labels: fork moves, Parental DNA, helicase, leading strand, Okazaki fragment, Lagging strand",
+        "type": "diagram",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "The lagging strand is made in small",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "pieces called Okazaki fragments, which",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "are joined by DNA ligase",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "Threshold frequency is the minimum",
+        "type": "header",
+        "legibility": "clear",
+        "q_header": "4"
+      },
+      {
+        "text": "frequency of light needed to emit",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "electrons from a metal surface.",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "Einstein's equations is h\nu = KE + W",
+        "type": "text",
+        "legibility": "fair",
+        "q_header": null
+      },
+      {
+        "text": "h\nu = \u03c6_0 + KE max . Here h\nu is the",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "photon energy , \u03c6_0 is the work",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "function and KE max is the",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "maximum kinetic energy of the",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      },
+      {
+        "text": "electrons.",
+        "type": "text",
+        "legibility": "clear",
+        "q_header": null
+      }
+    ]
+  ]
+}
