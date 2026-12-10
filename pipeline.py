@@ -5,7 +5,7 @@ Gemini (free tier) version.
 Usage:
     pip install google-genai
     set GEMINI_API_KEY (from aistudio.google.com)
-    python pipeline_gemini.py rubric_class12.json page1.jpg page2.jpg [...]   # pages in order
+    python pipeline.py rubric.json page1.jpg page2.jpg [...]   # pages in order
 
 Writes results.json and prints a summary table.
 """
